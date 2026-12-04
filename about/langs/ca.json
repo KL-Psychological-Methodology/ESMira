@@ -15,5 +15,6 @@
     "offline_desc": "ESMira també funciona sense una connexió a Internet contínua. Totes les funcionalitats relacionades amb l'estudi s'emmagatzemen localment dins l'aplicació, i les dades recopilades es guarden a la memòria cau i es pugen un cop es disposa de connexió a Internet.",
     "devices_title": "Web, Android i iOS",
     "join_desc": "Per participar en un estudi, els participants només han d'instal·lar l'aplicació mòbil i utilitzar l'escàner de codis QR integrat per escanejar el codi QR específic de l'estudi (que es genera automàticament pel servidor ESMira).",
-    "join_title": "Participa en estudis fàcilment"
+    "join_title": "Participa en estudis fàcilment",
+    "devices_desc": "Els participants poden utilitzar la interfície web per completar qüestionaris, o bé fer servir les aplicacions natives corresponents per a iOS o Android. Les <a href='https://github.com/KL-Psychological-Methodology/ESMira-apps'>Open-Source-Apps</a> disponibles a les botigues d'aplicacions reben suport i manteniment per part nostra. Sempre manteniu el control de les vostres dades."
 }
