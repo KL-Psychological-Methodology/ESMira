@@ -16,5 +16,15 @@
     "devices_title": "Web, Android i iOS",
     "join_desc": "Per participar en un estudi, els participants només han d'instal·lar l'aplicació mòbil i utilitzar l'escàner de codis QR integrat per escanejar el codi QR específic de l'estudi (que es genera automàticament pel servidor ESMira).",
     "join_title": "Participa en estudis fàcilment",
-    "devices_desc": "Els participants poden utilitzar la interfície web per completar qüestionaris, o bé fer servir les aplicacions natives corresponents per a iOS o Android. Les <a href='https://github.com/KL-Psychological-Methodology/ESMira-apps'>Open-Source-Apps</a> disponibles a les botigues d'aplicacions reben suport i manteniment per part nostra. Sempre manteniu el control de les vostres dades."
+    "devices_desc": "Els participants poden utilitzar la interfície web per completar qüestionaris, o bé fer servir les aplicacions natives corresponents per a iOS o Android. Les <a href='https://github.com/KL-Psychological-Methodology/ESMira-apps'>Open-Source-Apps</a> disponibles a les botigues d'aplicacions reben suport i manteniment per part nostra. Sempre manteniu el control de les vostres dades.",
+    "feedback_title": "Feedback personal",
+    "chat_title": "Xat anònim",
+    "update_title": "Actualitza el servidor amb un sol clic",
+    "update_desc": "ESMira es pot actualitzar automàticament amb un sol clic. Aleshores, crearà una còpia de seguretat, baixarà la versió més recent des de GitHub i, si cal, actualitzarà l'estructura de dades a la versió més nova.",
+    "free_title": "Completament gratuït",
+    "feedback_desc": "L'investigador pot configurar gràfics complexos que es calcularan automàticament a partir de les dades dels participants. Aquestes estadístiques poden ser personalitzades per a cada participant o bé calcular-se a partir de les dades de tots els participants.",
+    "chat_desc": "Els participants poden comunicar-se amb l'investigador directament des de l'aplicació i mantenir-se completament anònims durant la comunicació. A més, els investigadors poden enviar missatges importants a tots els participants d'un estudi.",
+    "advantages_researchers": "Avantatges per als investigadors",
+    "setup_desc": "Per configurar el vostre propi servidor d'ESMira, només calen uns coneixements bàsics d'informàtica. Només heu de copiar els fitxers necessaris al vostre servidor, obrir la pàgina principal d'ESMira i seguir les instruccions.<a href=\"https://github.com/JodliDev/ESMira/wiki/Setting-up-a-server\" target=\"_blank\">Més informació</a>.",
+    "setup_title": "Configuració senzilla del servidor"
 }
