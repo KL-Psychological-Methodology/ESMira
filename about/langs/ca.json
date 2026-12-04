@@ -1,3 +1,17 @@
 {
-    "about_text": "ESMira és una eina desenvolupada per a projectes de recerca que utilitzen dissenys basats en el mètode de mostreig d'experiències (ESM, AA, EMA, etc.). ESMira ofereix un procés de configuració molt senzill i és fàcil d'utilitzar; a més, és gratuïta, descentralitzada i de codi obert. Els administradors dels estudis poden instal·lar ESMira al seu propi espai web sense necessitat de grans coneixements tècnics, fet que els permet mantenir la independència respecte a serveis de tercers."
+    "about_text": "ESMira és una eina desenvolupada per a projectes de recerca que utilitzen dissenys basats en el mètode de mostreig d'experiències (ESM, AA, EMA, etc.). ESMira ofereix un procés de configuració molt senzill i és fàcil d'utilitzar; a més, és gratuïta, descentralitzada i de codi obert. Els administradors dels estudis poden instal·lar ESMira al seu propi espai web sense necessitat de grans coneixements tècnics, fet que els permet mantenir la independència respecte a serveis de tercers.",
+    "esmira_own_server_get_started": "Descobreix a GitHub com configurar el teu propi servidor ESMira amb només uns coneixements informàtics limitats.",
+    "advantages_participants": "Beneficis per als participants",
+    "wiki": "Wiki",
+    "demo": "Servidor de demostració",
+    "anonymous_title": "Totalment anònim",
+    "offline_title": "Totalment funcional sense connexió",
+    "use_for_own_studies": "Utilitza ESMira per als teus propis estudis",
+    "anonymous_desc": "En obrir l'aplicació per primera vegada, a cada participant se li assigna un identificador d'usuari generat aleatòriament, que s'utilitza per carregar dades o enviar missatges. Els participants no han de facilitar cap informació personal per utilitzar l'aplicació.",
+    "more_information": "Més informació",
+    "repository": "Repositori de GitHub",
+    "discussions": "Fòrum de discussió",
+    "translations": "Plataforma de traducció",
+    "offline_desc": "ESMira també funciona sense una connexió a Internet contínua. Totes les funcionalitats relacionades amb l'estudi s'emmagatzemen localment dins l'aplicació, i les dades recopilades es guarden a la memòria cau i es pugen un cop es disposa de connexió a Internet.",
+    "devices_title": "Web, Android i iOS"
 }
