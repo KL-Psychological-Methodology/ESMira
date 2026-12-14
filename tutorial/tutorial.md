@@ -4,7 +4,7 @@ Lewetz, D., & Stieger, S. (2024). ESMira: A decentralized open-source applicatio
 
 ## Tutorials of ESMira
 
-Stieger, S., Lewetz, D., Volsa, S., & Willinger, D. (2026). How to design an experience sampling method (ESM) study with ESMira: A cookbook. *Behavior Research Methods*.
+Stieger, S., Lewetz, D., Volsa, S., & Willinger, D. (2026). How to design an experience sampling method (ESM) study with ESMira: A cookbook. *Behavior Research Methods, 59*, 18. https://doi.org/10.3758/s13428-026-03254-z
 
 ## Open files (data, material, study files):
 
